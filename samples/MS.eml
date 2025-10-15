@@ -1,0 +1,11 @@
+From: "Microsoft Account Team" <account@microsoft-security.org>
+To: <user@example.com>
+Subject: Your Account Has Been Locked
+Date: Fri, 17 May 2024 11:45:00 +0000
+
+We've detected suspicious activity on your Microsoft account.
+
+To unlock your account, please verify your identity:
+http://microsoft-account-verify.com/recover
+
+This is an automated security message.

@@ -1,0 +1,21 @@
+From: "order-update@amazon.com" <order-update@amazon.com>
+To: <customer@example.com>
+Subject: Your Amazon.com Order #123-4567890-1234567
+Date: Mon, 20 May 2024 09:45:00 -0700
+Received-SPF: pass
+
+Hello Customer,
+
+Thank you for your order! We’ll send a confirmation when your items ship.
+
+Order #123-4567890-1234567
+------------------------------------------------
+1x USB-C Cable - $12.99
+Estimated delivery: May 25, 2024
+------------------------------------------------
+
+Track your order:
+https://www.amazon.com/gp/order-details?orderID=123-4567890-1234567
+
+Need help? Contact us:
+https://www.amazon.com/contact-us
